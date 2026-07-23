@@ -6,6 +6,8 @@ Projekt łączy w sobie **Pythona** (do pobrania i wyczyszczenia danych oraz po�
 
 Szczególną informacją zwrotną w tym projekcie jest **Wskaźnik Popularności (Underground Score)** – algorytm sprawdza globalną popularność słuchanych utworów i pokazuje na wykresie, jak bardzo w danym okresie gust skłaniał się ku mainstreamowi, a jak bardzo w stronę muzycznego podziemia.
 
+Instrukjcę znajdziesz poniżej zdjęć.
+
 ### 📸 Jak to wygląda w praktyce:
 <img width="1151" height="647" alt="image" src="https://github.com/user-attachments/assets/675fec58-32d4-49bc-be07-dba3c1facff9" />
 <img width="1149" height="646" alt="image" src="https://github.com/user-attachments/assets/1f754629-a886-40e3-90e5-bd2096cd72c1" />
