@@ -127,6 +127,6 @@ if __name__ == "__main__":
     if czyszczenie_danych is not None:
         praca_na_api = praca_na_last_fm(czyszczenie_danych, klucz_api, sekret_api)
         export_do_schematu_gwiazdy(praca_na_api)
-        print("Proces zakończył się całkowitym sukcesem!")
+        print("Proces zakończył się sukcesem!")
     else:
         print("Przerwano działanie skryptu z powodu braku plików danych.")
