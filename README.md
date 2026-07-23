@@ -1,6 +1,6 @@
 # 🎵 Spotify wrapped z całej historii konta
 
-Cześć! Ten projekt to "Spotify wrapped" dla całej historii konta. Zamiast czekać na koniec roku, stworzyłem narzędzie, które pozwala przeanalizować całą historię słuchania muzyki na koncie Spotify (od samego początku jego istnienia!). 
+Hej! Ten projekt to "Spotify wrapped" dla całej historii konta. Zamiast czekać na koniec roku, stworzyłem narzędzie, które pozwala przeanalizować całą historię słuchania muzyki na koncie Spotify (od samego początku jego istnienia!). 
 
 Projekt łączy w sobie **Pythona** (do pobrania i wyczyszczenia danych oraz połączenia się z API Last.fm) oraz **Power BI** (do stworzenia interaktywnego, analitycznego dashboardu w trybie Dark Mode). 
 
