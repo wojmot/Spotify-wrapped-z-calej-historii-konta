@@ -1,14 +1,14 @@
-# 🎵 Spotify wrapped z całej historii konta
+# Spotify wrapped z całej historii konta
 
 Hej! Ten projekt to "Spotify wrapped" dla całej historii konta. Zamiast czekać na koniec roku, stworzyłem narzędzie, które pozwala przeanalizować całą historię słuchania muzyki na koncie Spotify (od samego początku jego istnienia!). 
 
 Projekt łączy w sobie **Pythona** (do pobrania i wyczyszczenia danych oraz połączenia się z API Last.fm) oraz **Power BI** (do stworzenia interaktywnego, analitycznego dashboardu w trybie Dark Mode). 
 
-Szczególną informacją zwrotną w tym projekcie jest **Wskaźnik Popularności (Underground Score)** – algorytm sprawdza globalną popularność słuchanych utworów i pokazuje na wykresie, jak bardzo w danym okresie gust skłaniał się ku mainstreamowi, a jak bardzo w stronę muzycznego podziemia.
+Szczególną informacją zwrotną w tym projekcie jest **Wskaźnik Popularności (Underground Score)** - algorytm sprawdza globalną popularność słuchanych utworów i pokazuje na wykresie, jak bardzo w danym okresie gust skłaniał się ku mainstreamowi, a jak bardzo w stronę muzycznego podziemia.
 
 Instrukjcę znajdziesz poniżej zdjęć.
 
-### 📸 Jak to wygląda w praktyce:
+### Jak to wygląda w praktyce:
 <img width="1151" height="647" alt="image" src="https://github.com/user-attachments/assets/675fec58-32d4-49bc-be07-dba3c1facff9" />
 <img width="1149" height="646" alt="image" src="https://github.com/user-attachments/assets/1f754629-a886-40e3-90e5-bd2096cd72c1" />
 <img width="1149" height="644" alt="image" src="https://github.com/user-attachments/assets/5400a504-4d63-4e9d-b49e-427fc873db1c" />
@@ -17,7 +17,7 @@ Instrukjcę znajdziesz poniżej zdjęć.
 
 ---
 
-## 🛠️ Czego potrzebujesz, żeby odpalić to u siebie?
+## Czego potrzebujesz, żeby odpalić to u siebie?
 
 Jeśli chcesz przepuścić przez ten projekt własne dane ze Spotify, potrzebujesz tylko trzech darmowych rzeczy:
 1. Zainstalowanego **Pythona** (wraz z bibliotekami `pandas` i `pylast`).
@@ -26,13 +26,13 @@ Jeśli chcesz przepuścić przez ten projekt własne dane ze Spotify, potrzebuje
 
 ---
 
-## 🚀 Instrukcja Krok po Kroku
+## Instrukcja Krok po Kroku
 
 ### Krok 1: Zdobądź swoje dane ze Spotify
 1. Wejdź na stronę ustawień konta Spotify (przez przeglądarkę).
 2. Przejdź do zakładki **Prywatność** -> **Pobierz swoje dane**.
 3. Zaznacz opcję **Rozszerzona historia przesyłania strumieniowego (Extended streaming history)**. 
-4. Spotify wyśle Ci pliki na maila (może to potrwać kilka dni). Gdy je pobierzesz, wypakuj paczkę – w środku znajdziesz pliki o nazwie `Streaming_History_Audio_X.json`. Włóż je wszystkie do jednego, nowego folderu na swoim komputerze.
+4. Spotify wyśle Ci pliki na maila (może to potrwać kilka dni). Gdy je pobierzesz, wypakuj paczkę - w środku znajdziesz pliki o nazwie `Streaming_History_Audio_X.json`. Włóż je wszystkie do jednego, nowego folderu na swoim komputerze.
 
 ### Krok 2: Zdobądź darmowe klucze API Last.fm
 1. Zaloguj się na Last.fm i wejdź na stronę [Create API account](https://www.last.fm/api/account/create).
