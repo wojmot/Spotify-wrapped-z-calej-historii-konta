@@ -84,7 +84,7 @@ def praca_na_last_fm(dane, klucz_api, sekret_api):
     return koncowe_dane
 
 
-def export_do_schematu_gwiazdy(koncowe_dane):
+def export_do_schematu_gwiazdy(koncowe_dane, folder_wyjsciowy):
     dim_artists = koncowe_dane[["artists"]].drop_duplicates().copy()
     dim_artists = dim_artists.reset_index(drop=True)
     dim_artists['artists_id'] = range(1, len(dim_artists) + 1)
@@ -101,11 +101,12 @@ def export_do_schematu_gwiazdy(koncowe_dane):
     fact_streams = fact_streams.reset_index(drop=True)
     fact_streams["stream_id"] = range(1, len(fact_streams) + 1)
 
-    dim_artists.to_csv("dim_artists.csv", index=False)
-    dim_tracks.to_csv("dim_tracks.csv", index=False)
-    fact_streams.to_csv("fact_streams.csv", index=False)
+    dim_artists.to_csv(os.path.join(folder_wyjsciowy, "dim_artists.csv"), index=False)
+    dim_tracks.to_csv(os.path.join(folder_wyjsciowy, "dim_tracks.csv"), index=False)
+    fact_streams.to_csv(os.path.join(folder_wyjsciowy, "fact_streams.csv"), index=False)
 
-    conn = sqlite3.connect("hurtownia.db")
+    conn = sqlite3.connect(os.path.join(folder_wyjsciowy, "hurtownia.db"))
+
     dim_artists.to_sql("dim_artists", conn, if_exists="replace", index=False)
     dim_tracks.to_sql("dim_tracks", conn, if_exists="replace", index=False)
     fact_streams.to_sql("fact_streams", conn, if_exists="replace", index=False)
@@ -115,7 +116,8 @@ def export_do_schematu_gwiazdy(koncowe_dane):
 
 
 if __name__ == "__main__":
-    sciezka_folderu = input("Podaj ścieżkę folderu, w którym znajdują się pliki Spotify JSON: ")
+    sciezka_folderu = input("Podaj ścieżkę folderu, w którym znajdują się pliki Spotify JSON: ").strip().strip('"')
+    miejsce_zapisu = input("Podaj ścieżkę, w której ma powstać folder z tabelami dla Power BI: ").strip().strip('"')
     klucz_api = input("Podaj klucz API do Last.fm: ")
     sekret_api = input("Podaj sekret API do Last.fm: ")
 
@@ -126,7 +128,10 @@ if __name__ == "__main__":
 
     if czyszczenie_danych is not None:
         praca_na_api = praca_na_last_fm(czyszczenie_danych, klucz_api, sekret_api)
-        export_do_schematu_gwiazdy(praca_na_api)
+        folder_wyjsciowy = os.path.join(miejsce_zapisu, "Folder_z_danymi")
+        os.makedirs(folder_wyjsciowy, exist_ok=True)
+        export_do_schematu_gwiazdy(praca_na_api, folder_wyjsciowy)
         print("Proces zakończył się sukcesem!")
+        print(f"Pliki zapisano w: {os.path.abspath(folder_wyjsciowy)}")
     else:
         print("Przerwano działanie skryptu z powodu braku plików danych.")
