@@ -9,11 +9,12 @@ Szczególną informacją zwrotną w tym projekcie jest **Wskaźnik Popularności
 Instrukjcę znajdziesz poniżej zdjęć.
 
 ### Jak to wygląda w praktyce:
-<img width="1151" height="647" alt="image" src="https://github.com/user-attachments/assets/675fec58-32d4-49bc-be07-dba3c1facff9" />
-<img width="1149" height="646" alt="image" src="https://github.com/user-attachments/assets/1f754629-a886-40e3-90e5-bd2096cd72c1" />
-<img width="1149" height="644" alt="image" src="https://github.com/user-attachments/assets/5400a504-4d63-4e9d-b49e-427fc873db1c" />
-<img width="1150" height="647" alt="image" src="https://github.com/user-attachments/assets/2674b992-558d-470d-9da0-cb8d935f248d" />
-
+<img width="1310" height="736" alt="image" src="https://github.com/user-attachments/assets/6c5255ad-edc5-40ff-b47c-ee007c1a3438" />
+<img width="1312" height="737" alt="image" src="https://github.com/user-attachments/assets/8ca49439-c39f-4755-83d5-b30cb68856e0" />
+<img width="1309" height="735" alt="image" src="https://github.com/user-attachments/assets/1bcf8d20-adbf-4126-85c3-7ad81fe49ffc" />
+<img width="1308" height="734" alt="image" src="https://github.com/user-attachments/assets/4a5e0fab-0933-425c-9a92-bf05efbcd580" />
+<img width="1310" height="736" alt="image" src="https://github.com/user-attachments/assets/4ce028e4-1873-4c39-bd28-c4cff8902e5e" />
+<img width="1311" height="734" alt="image" src="https://github.com/user-attachments/assets/7950ca09-1f6b-4594-be44-b02c5d8d2bb5" />
 
 ---
 
