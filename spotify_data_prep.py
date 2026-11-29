@@ -20,7 +20,6 @@ def zaladowanie_i_czyszczenie_danych(sciezka_folderu):
     tabela = pd.concat(lista_pojedynczych_tabel, ignore_index=True)
 
     tabela["min_played"] = tabela["ms_played"] / 60000
-    tabela = tabela[tabela["min_played"] >= 0.16]
 
     tabela["warsaw_time"] = pd.to_datetime(tabela["ts"], utc=True)
     tabela["warsaw_time"] = tabela["warsaw_time"].dt.tz_convert("Europe/Warsaw")
@@ -75,7 +74,7 @@ def praca_na_last_fm(dane, klucz_api, sekret_api):
     kolumny_do_usuniecia = [
         'ip_addr', 'episode_name', 'episode_show_name', 'spotify_episode_uri',
         'audiobook_title', 'audiobook_uri', 'audiobook_chapter_uri', 'audiobook_chapter_title',
-        'offline', 'offline_timestamp', 'incognito_mode', 'reason_start', 'reason_end', 'shuffle'
+        'offline', 'offline_timestamp', 'incognito_mode'
     ]
 
     koncowe_dane.drop(columns=kolumny_do_usuniecia, inplace=True, errors='ignore')
@@ -97,7 +96,7 @@ def export_do_schematu_gwiazdy(koncowe_dane, folder_wyjsciowy):
 
     glowna = pd.merge(glowna_oraz_id_artysty, dim_tracks, on=["track_name", "artists_id"], how="left")
 
-    fact_streams = glowna[["track_id", "min_played", "warsaw_time"]].copy()
+    fact_streams = glowna[["track_id", "min_played", "warsaw_time", "skipped", "shuffle", "reason_start", "reason_end"]].copy()
     fact_streams = fact_streams.reset_index(drop=True)
     fact_streams["stream_id"] = range(1, len(fact_streams) + 1)
 
