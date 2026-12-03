@@ -15,6 +15,8 @@ Instrukjcę znajdziesz poniżej zdjęć.
 <img width="1308" height="734" alt="image" src="https://github.com/user-attachments/assets/4a5e0fab-0933-425c-9a92-bf05efbcd580" />
 <img width="1310" height="736" alt="image" src="https://github.com/user-attachments/assets/4ce028e4-1873-4c39-bd28-c4cff8902e5e" />
 <img width="1311" height="734" alt="image" src="https://github.com/user-attachments/assets/7950ca09-1f6b-4594-be44-b02c5d8d2bb5" />
+<img width="1260" height="707" alt="image" src="https://github.com/user-attachments/assets/f1e80e71-fae3-4cdd-b62a-4c3bd3772a19" />
+
 
 ---
 
