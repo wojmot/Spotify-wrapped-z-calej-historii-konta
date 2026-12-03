@@ -77,8 +77,8 @@ def praca_na_last_fm(dane, klucz_api, sekret_api):
         'offline', 'offline_timestamp', 'incognito_mode'
     ]
 
-    koncowe_dane.drop(columns=kolumny_do_usuniecia, inplace=True, errors='ignore')
-    koncowe_dane.dropna(subset=['track_name', 'liczba_odtworzen'], inplace=True)
+    koncowe_dane = koncowe_dane.drop(columns=kolumny_do_usuniecia, errors='ignore')
+    koncowe_dane = koncowe_dane.dropna(subset=['track_name', 'liczba_odtworzen'])
 
     return koncowe_dane
 

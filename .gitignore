@@ -2,4 +2,7 @@
 *.csv
 *.pbix
 *.db
+*.env
 __pycache__/
+modele/
+pilotaz_cechy.csv
